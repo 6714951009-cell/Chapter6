@@ -1,19 +1,19 @@
 Chapter 6: การพัฒนาโปรแกรมฝั่งลูกข่ายร่วมกับ AI Model
 
-## 👤 ผู้จัดทำ
+##  ผู้จัดทำ
 
 | | |
 |---|---|
-| **ชื่อ-นามสกุล** | _(ใส่ชื่อ-นามสกุล)_ |
+| **ชื่อ-นามสกุล** |นายวสิษฐ์พล ชวลิต|
 | **รหัสนักศึกษา** | 6714951009 |
 
 ---
 
-# 📝 Homework: DepthLens – Depth Estimation บนเว็บเบราว์เซอร์ (`depth.html`)
+# Homework: DepthLens – Depth Estimation บนเว็บเบราว์เซอร์ (`depth.html`)
 
 งานนี้ต่อยอดจาก**แบบฝึกหัดที่ 2 (TensorFlow.js / MobileNet)** โดยเปลี่ยนงานจาก *จำแนกประเภทภาพ* (Image Classification) เป็น *ประมาณความลึกของภาพ* (Monocular Depth Estimation) ด้วยโมเดล Depth Anything V2 โมเดลรันบนเว็บเบราว์เซอร์ทั้งหมดผ่าน Transformers.js จึงไม่ต้องเรียก API และไม่ต้องติดตั้ง Python เพิ่ม
 
-## 🤖 ชื่อโมเดล AI ที่ใช้
+## ชื่อโมเดล AI ที่ใช้
 
 | รายการ | รายละเอียด |
 |---|---|
@@ -23,7 +23,7 @@ Chapter 6: การพัฒนาโปรแกรมฝั่งลูกข
 | **ไลบรารีที่ใช้รันบนเบราว์เซอร์** | Transformers.js v3 – https://huggingface.co/docs/transformers.js |
 | **ประเภทงาน** | Monocular Depth Estimation (ประมาณระยะความลึกจากรูปภาพเดียว) |
 
-## ⚙️ รายละเอียดการทำงานของแอปพลิเคชัน
+##  รายละเอียดการทำงานของแอปพลิเคชัน
 
 แอปรับรูปภาพ 1 รูป แล้วสร้าง **Depth Map** ที่แสดงว่าส่วนไหนของภาพอยู่**ใกล้**หรือ**ไกล**จากกล้อง เมื่อใช้โทนสี Turbo สีแดงคือส่วนที่อยู่ใกล้ และสีน้ำเงินคือส่วนที่อยู่ไกล ผู้ใช้เปรียบเทียบ Depth Map กับรูปต้นฉบับได้
 
@@ -49,7 +49,7 @@ Chapter 6: การพัฒนาโปรแกรมฝั่งลูกข
 | ไม่มีการจัดการข้อผิดพลาด | แสดงสถานะและข้อผิดพลาดบนหน้าเว็บ และสลับจาก WebGPU ไปใช้ WASM อัตโนมัติ |
 | หน้าเว็บเรียบ ๆ | UI ธีมมืด รองรับหน้าจอมือถือ (Responsive) |
 
-## 🚀 วิธีติดตั้งและการรันโปรแกรม (Setup Instructions)
+##  วิธีติดตั้งและการรันโปรแกรม (Setup Instructions)
 
 **สิ่งที่ต้องมี:**
 - Python 3 (ใช้เปิด local server เท่านั้น)
@@ -72,13 +72,13 @@ python -m http.server 8080
 > **หมายเหตุ:** Homework ไม่ต้องสร้าง venv และไม่ต้องติดตั้ง `requirements.txt` เพราะทุกอย่างรันบนเบราว์เซอร์
 > ถ้าใช้ port 8080 ไม่ได้ (`WinError 10013`) ให้เปลี่ยนไปใช้ `python -m http.server 5500`
 
-## 🖼️ รูปภาพผลการทำงาน (Screenshots / Demo)
+##  รูปภาพผลการทำงาน (Screenshots / Demo)
 
 <img width="1919" height="954" alt="Screenshot 2026-12-18 131650" src="https://github.com/user-attachments/assets/55604234-3c8b-49b2-9509-0a2e3a3a9c2f" />
 
 ---
 
-# 📚 แบบฝึกหัดในบทเรียน
+#  แบบฝึกหัดในบทเรียน
 
 | แบบฝึกหัด | ไฟล์ | โมเดล | วิธีรัน |
 |---|---|---|---|
@@ -122,17 +122,16 @@ python fashion.py test.jpg
 | <img width="1919" height="1079" alt="Screenshot 2026-12-18 115028" src="https://github.com/user-attachments/assets/428c57ad-c5f6-4b2e-b828-df2c748f22b7" />
 <img width="1919" height="1079" alt="Screenshot 2026-12-18 115018" src="https://github.com/user-attachments/assets/cc4084a4-06b1-45d7-84ef-8bb35c612fa1" />
 <img width="959" height="952" alt="Screenshot 2026-12-18 120021" src="https://github.com/user-attachments/assets/fc57e467-a964-4beb-a630-f84560c9feab" />|<img width="1919" height="1032" alt="Screenshot 2026-12-18 130843" src="https://github.com/user-attachments/assets/dd45000a-c78a-4078-b69d-5f2bde9e9663" />
-<img width="1919" height="1032" alt="Screenshot 2026-12-18 130843" src="https://github.com/user-attachments/assets/d6e65673-3a3c-466a-9fc8-03d7bb459839" />
 
  |
 
 ---
 
-## 📁 โครงสร้างโฟลเดอร์
+##  โครงสร้างโฟลเดอร์
 
 ```
 Chapter6/
-├── depth.html           # ⭐ Homework – DepthLens (ไฟล์หลัก)
+├── depth.html           #  Homework – DepthLens (ไฟล์หลัก)
 ├── cars.html            # แบบฝึกหัดที่ 1
 ├── cars.json            # แบบฝึกหัดที่ 1 – ข้อมูลรถยนต์
 ├── mobilenet.html       # แบบฝึกหัดที่ 2
@@ -140,6 +139,5 @@ Chapter6/
 ├── test.jpg             # แบบฝึกหัดที่ 3 – รูปทดสอบ
 ├── requirements.txt     # แพ็กเกจ Python สำหรับแบบฝึกหัดที่ 3
 ├── screenshots/         # ภาพผลการทำงาน
-├── .gitignore
 └── README.md
 ```
