@@ -121,10 +121,13 @@ python fashion.py
 ## รูปภาพผลการทำงาน (Screenshots / Demo)
 
 ### แบบฝึกหัดที่ 1: Car Marketplace
-![Car Marketplace](screenshots/ex1-cars.png)
+<img width="1919" height="1079" alt="Screenshot 2026-12-18 115028" src="https://github.com/user-attachments/assets/6ffff32a-ea86-47ad-9203-39306cfadcc1" />
+<img width="1919" height="1079" alt="Screenshot 2026-12-18 115018" src="https://github.com/user-attachments/assets/1229db04-36f9-4d63-a616-f540272cec54" />
+
 
 ### แบบฝึกหัดที่ 2: TensorFlow.js Image Classification
-![MobileNet Classification](screenshots/ex2-mobilenet.png)
+<img width="959" height="952" alt="Screenshot 2026-12-18 120021" src="https://github.com/user-attachments/assets/b48eaaf6-d1e1-4e96-9ecc-ce526566aed1" />
+
 
 ### แบบฝึกหัดที่ 3: YOLOS Fashion Object Detection
 ![YOLOS Fashion Detection](screenshots/ex3-fashion.png)
