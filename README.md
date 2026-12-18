@@ -119,7 +119,9 @@ python fashion.py test.jpg
 
 | แบบฝึกหัดที่ 1 | แบบฝึกหัดที่ 2 | แบบฝึกหัดที่ 3 |
 |---|---|---|
-| <img width="1919" height="1079" alt="Screenshot 2026-12-18 115028" src="https://github.com/user-attachments/assets/428c57ad-c5f6-4b2e-b828-df2c748f22b7" /> <img width="1919" height="1079" alt="Screenshot 2026-12-18 115018" src="https://github.com/user-attachments/assets/cc4084a4-06b1-45d7-84ef-8bb35c612fa1" /> | <img width="959" height="952" alt="Screenshot 2026-12-18 120021" src="https://github.com/user-attachments/assets/fc57e467-a964-4beb-a630-f84560c9feab" /> |<img width="1919" height="1032" alt="Screenshot 2026-12-18 130843" src="https://github.com/user-attachments/assets/dd45000a-c78a-4078-b69d-5f2bde9e9663" /> |
+| <img width="1919" height="1079" alt="Screenshot 2026-12-18 115028" src="https://github.com/user-attachments/assets/428c57ad-c5f6-4b2e-b828-df2c748f22b7" /> <img width="1919" height="1079" alt="Screenshot 2026-12-18 115018" src="https://github.com/user-attachments/assets/cc4084a4-06b1-45d7-84ef-8bb35c612fa1" /> |
+| <img width="959" height="952" alt="Screenshot 2026-12-18 120021" src="https://github.com/user-attachments/assets/fc57e467-a964-4beb-a630-f84560c9feab" /> | 
+| <img width="1919" height="1032" alt="Screenshot 2026-12-18 130843" src="https://github.com/user-attachments/assets/dd45000a-c78a-4078-b69d-5f2bde9e9663" /> |
 
 ---
 
